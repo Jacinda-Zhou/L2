@@ -1,5 +1,11 @@
 import numpy as np
 
+
+
+
+
+
+
 dt = 0.01  # time step
 t_f = 50
 t = np.arange(0, t_f, dt)   
@@ -25,3 +31,4 @@ for i in range(n-1):
     x[i+1] = x[i] + dt * (sigma * (y[i] - x[i]))
     y[i+1] = y[i] + dt * (x[i] * (rho - z[i]) - y[i])
     z[i+1] = z[i] + dt * (x[i] * y[i] - beta * z[i])
+
